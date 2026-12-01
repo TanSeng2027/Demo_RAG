@@ -48,7 +48,7 @@ COLLECTION_NAME = os.getenv("COLLECTION_NAME", "so_tay_sv")
 # Tăng số này mỗi khi đổi cách chia chunk / metadata -> chỉ mục cũ bị báo "lỗi thời"
 INDEX_SCHEMA = 2
 
-CHUNK_WORDS = int(os.getenv("CHUNK_WORDS", "60"))       # số từ tối đa mỗi chunk
+CHUNK_WORDS = int(os.getenv("CHUNK_WORDS", "65"))       # số từ tối đa mỗi chunk
 CHUNK_OVERLAP = int(os.getenv("CHUNK_OVERLAP", "15"))   # 0 = không chồng lấn
 TOP_K = int(os.getenv("TOP_K", "5"))
 MIN_SCORE = float(os.getenv("MIN_SCORE", "0.30"))       # ngưỡng tương đồng tuyệt đối
