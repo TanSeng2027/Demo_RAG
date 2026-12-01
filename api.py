@@ -3,6 +3,7 @@ api.py - Backend FastAPI cho trợ lý tra cứu Sổ tay sinh viên.
 
 Chạy:   uvicorn api:app --reload --port 8000
 Tài liệu API tự sinh: http://localhost:8000/docs
+LLM cố định: Qwen 2.5 3B chạy cục bộ qua Ollama (xem rag_core.LLM_MODEL).
 """
 
 import os
@@ -31,12 +32,14 @@ _last_stats: dict = {}
 async def lifespan(app: FastAPI):
     # Tải mô hình embedding một lần khi khởi động server
     rc.get_embed_model()
+    if rc.index_size() and not rc.index_is_current():
+        rc.log.warning("Chỉ mục hiện có được tạo bằng phiên bản cũ, hãy lập chỉ mục lại.")
     yield
 
 
 app = FastAPI(
     title="API tra cứu Sổ tay sinh viên (RAG)",
-    version="1.0.0",
+    version="2.0.0",
     lifespan=lifespan,
 )
 app.add_middleware(
@@ -55,7 +58,10 @@ class Hit(BaseModel):
     page: Optional[int] = None
     page_end: Optional[int] = None
     section: str = ""
+    doc: str = ""
     score: float
+    expanded: bool = False   # lấy thêm cùng mục, không qua tìm kiếm vector
+    used: bool = False       # đã đưa vào prompt cho LLM
     page_label: str
 
 
@@ -64,8 +70,6 @@ class AskRequest(BaseModel):
     mode: Literal["rag", "no_rag", "compare"] = "rag"
     top_k: int = Field(rc.TOP_K, ge=1, le=20)
     min_score: float = Field(rc.MIN_SCORE, ge=0.0, le=1.0)
-    provider: Literal["gemini", "openai", "ollama"] = "gemini"
-    model: Optional[str] = None
 
 
 class AskResponse(BaseModel):
@@ -75,8 +79,8 @@ class AskResponse(BaseModel):
     no_rag_answer: Optional[str] = None
     hits: list[Hit] = []
     llm_called: bool = False
-    provider: str
-    model: str
+    provider: str = rc.LLM_PROVIDER
+    model: str = rc.LLM_MODEL
     elapsed: float
 
 
@@ -93,6 +97,7 @@ class StatusResponse(BaseModel):
     ready: bool
     chunks: int
     indexing: bool
+    outdated: bool          # chỉ mục tạo bằng cách chia chunk cũ -> cần lập lại
     last_stats: dict
 
 
@@ -112,7 +117,8 @@ def config():
         "chunk_overlap": rc.CHUNK_OVERLAP,
         "top_k": rc.TOP_K,
         "min_score": rc.MIN_SCORE,
-        "default_models": rc.DEFAULT_MODELS,
+        "llm_provider": rc.LLM_PROVIDER,
+        "llm_model": rc.LLM_MODEL,
         "embed_model": rc.EMBED_MODEL_NAME,
     }
 
@@ -120,8 +126,9 @@ def config():
 @app.get("/index/status", response_model=StatusResponse)
 def index_status():
     n = rc.index_size()
-    return StatusResponse(ready=n > 0, chunks=n,
-                          indexing=_index_lock.locked(), last_stats=_last_stats)
+    return StatusResponse(ready=n > 0, chunks=n, indexing=_index_lock.locked(),
+                          outdated=n > 0 and not rc.index_is_current(),
+                          last_stats=_last_stats)
 
 
 @app.post("/index", response_model=IndexResponse)
@@ -136,15 +143,14 @@ def build_index(
         raise HTTPException(400, "Chồng lấn phải nhỏ hơn số từ / chunk.")
     if not _index_lock.acquire(blocking=False):
         raise HTTPException(409, "Đang lập chỉ mục, hãy thử lại sau.")
+    tmp_path = PDF_PATH + ".uploading"
     try:
-        tmp_path = PDF_PATH + ".uploading"
         with open(tmp_path, "wb") as f:
             shutil.copyfileobj(file.file, f)
         t0 = time.time()
         try:
             stats = rc.build_index(tmp_path, chunk_words, chunk_overlap)
         except ValueError as e:
-            os.remove(tmp_path)
             raise HTTPException(400, str(e))
         os.replace(tmp_path, PDF_PATH)
         stats["elapsed"] = round(time.time() - t0, 1)
@@ -152,30 +158,30 @@ def build_index(
         _last_stats.update(stats)
         return IndexResponse(**stats)
     finally:
+        if os.path.exists(tmp_path):
+            os.remove(tmp_path)
         _index_lock.release()
 
 
 @app.post("/ask", response_model=AskResponse)
 def ask(req: AskRequest):
-    if req.mode in ("rag", "compare") and rc.index_size() == 0:
+    use_rag = req.mode in ("rag", "compare")
+    if use_rag and rc.index_size() == 0:
         raise HTTPException(409, "Chưa có chỉ mục. Hãy tải PDF và lập chỉ mục trước.")
-    if _index_lock.locked():
+    if use_rag and _index_lock.locked():
         raise HTTPException(409, "Đang lập chỉ mục, hãy thử lại sau.")
 
-    model = req.model or rc.DEFAULT_MODELS[req.provider]
-    out = AskResponse(question=req.question, mode=req.mode,
-                      provider=req.provider, model=model, elapsed=0.0)
+    out = AskResponse(question=req.question, mode=req.mode, elapsed=0.0)
     t0 = time.time()
     try:
-        if req.mode in ("rag", "compare"):
-            answer, hits, called = rc.answer_with_rag(
-                req.question, req.top_k, req.min_score, req.provider, model)
+        if use_rag:
+            answer, hits, called = rc.answer_with_rag(req.question, req.top_k, req.min_score)
             out.rag_answer = answer
             out.llm_called = called
             out.hits = [Hit(**h, page_label=rc.page_label(h)) for h in hits]
         if req.mode in ("no_rag", "compare"):
-            out.no_rag_answer = rc.answer_without_rag(req.question, req.provider, model)
-    except Exception as e:  # lỗi khoá API, sai tên model, Ollama chưa chạy, quota...
+            out.no_rag_answer = rc.answer_without_rag(req.question)
+    except rc.LLMError as e:   # Ollama chưa chạy, chưa pull model, quá thời gian...
         raise HTTPException(502, f"Lỗi khi gọi mô hình ngôn ngữ: {e}")
     out.elapsed = round(time.time() - t0, 2)
     return out
