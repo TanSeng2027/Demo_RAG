@@ -1,7 +1,15 @@
 # Chạy backend FastAPI và giao diện Streamlit cùng lúc (Windows PowerShell)
 # Cách dùng:  .\run.ps1
 $ErrorActionPreference = "Stop"
-if (-not $env:GEMINI_API_KEY) { Write-Warning "Chưa đặt GEMINI_API_KEY; chế độ gemini sẽ báo lỗi." }
+$ollama = if ($env:OLLAMA_URL) { $env:OLLAMA_URL } else { "http://localhost:11434" }
+try {
+    $tags = Invoke-RestMethod "$ollama/api/tags" -TimeoutSec 3
+    if (-not ($tags.models.name -contains "qwen2.5:3b")) {
+        Write-Warning "Ollama chưa có model qwen2.5:3b. Hãy chạy: ollama pull qwen2.5:3b"
+    }
+} catch {
+    Write-Warning "Không kết nối được Ollama tại $ollama. Hãy mở Ollama hoặc chạy: ollama serve"
+}
 
 $py = ".\.venv\Scripts\python.exe"
 if (-not (Test-Path $py)) { $py = "python" }
