@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2039.0" viewBox="0 0 1800 2039.0" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="a23884a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#23884a"/></marker><marker id="s23884a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#23884a"/></marker><marker id="a57606a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="s57606a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="aa37a00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a37a00"/></marker><marker id="sa37a00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a37a00"/></marker><marker id="ac4501b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c4501b"/></marker><marker id="sc4501b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c4501b"/></marker><marker id="a2f6fd6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd6"/></marker><marker id="s2f6fd6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd6"/></marker><marker id="ac83434" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c83434"/></marker><marker id="sc83434" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c83434"/></marker><marker id="a7044c9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7044c9"/></marker><marker id="s7044c9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7044c9"/></marker><marker id="a1a8f80" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a8f80"/></marker><marker id="s1a8f80" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a8f80"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="900.0" y="46" font-size="26" font-weight="bold" text-anchor="middle" fill="#1f2328">LUỒNG HOẠT ĐỘNG – TRỢ LÝ TRA CỨU SỔ TAY SINH VIÊN (RAG + Qwen 2.5 3B)</text>
+<text x="900.0" y="74" font-size="14" font-weight="normal" text-anchor="middle" fill="#57606a">PDF → làm sạch → tách mục/khoản → embedding → ChromaDB   |   câu hỏi → truy xuất → lọc ngưỡng → mở rộng cùng Điều → Qwen → câu trả lời có trích nguồn</text>
+<rect x="60" y="190" width="170" height="63" rx="10" fill="#f4f4f5" stroke="#71717a" stroke-width="1.6"/>
+<text x="74" y="215" font-size="15" font-weight="bold" text-anchor="start" fill="#71717a">Người dùng</text>
+<text x="74" y="237" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">trình duyệt web</text>
+<rect x="290" y="170" width="250" height="101" rx="10" fill="#e8f1fd" stroke="#2f6fd6" stroke-width="1.6"/>
+<text x="304" y="195" font-size="15" font-weight="bold" text-anchor="start" fill="#2f6fd6">Streamlit – app.py</text>
+<text x="304" y="217" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">localhost:8501</text>
+<text x="304" y="236" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">tải PDF · hỏi đáp</text>
+<text x="304" y="255" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">hiển thị câu trả lời + nguồn</text>
+<rect x="620" y="160" width="280" height="120" rx="10" fill="#e6f6f4" stroke="#1a8f80" stroke-width="1.6"/>
+<text x="634" y="185" font-size="15" font-weight="bold" text-anchor="start" fill="#1a8f80">FastAPI – api.py</text>
+<text x="634" y="207" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">localhost:8000</text>
+<text x="634" y="226" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">POST /index · POST /ask</text>
+<text x="634" y="245" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">GET /index/status · /config</text>
+<text x="634" y="264" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">GET /health · /docs</text>
+<rect x="980" y="170" width="230" height="101" rx="10" fill="#fff4e0" stroke="#c77700" stroke-width="1.6"/>
+<text x="994" y="195" font-size="15" font-weight="bold" text-anchor="start" fill="#c77700">rag_core.py</text>
+<text x="994" y="217" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">lõi RAG: lập chỉ mục,</text>
+<text x="994" y="236" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">truy xuất, ghép prompt,</text>
+<text x="994" y="255" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">gọi LLM</text>
+<rect x="1300" y="140" width="440" height="63" rx="10" fill="#fdeee6" stroke="#c4501b" stroke-width="1.6"/>
+<text x="1314" y="165" font-size="15" font-weight="bold" text-anchor="start" fill="#c4501b">SentenceTransformer (MiniLM-L12 đa ngôn ngữ)</text>
+<text x="1314" y="187" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">embedding 384 chiều, chạy trên máy</text>
+<rect x="1300" y="217" width="440" height="63" rx="10" fill="#fdeee6" stroke="#c4501b" stroke-width="1.6"/>
+<text x="1314" y="242" font-size="15" font-weight="bold" text-anchor="start" fill="#c4501b">ChromaDB – thư mục ./chroma_db</text>
+<text x="1314" y="264" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">collection so_tay_sv: 2006 chunk + metadata</text>
+<rect x="1300" y="294" width="440" height="63" rx="10" fill="#f1eafd" stroke="#7044c9" stroke-width="1.6"/>
+<text x="1314" y="319" font-size="15" font-weight="bold" text-anchor="start" fill="#7044c9">Ollama – localhost:11434</text>
+<text x="1314" y="341" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">mô hình qwen2.5:3b, chạy cục bộ, không cần khoá API</text>
+<rect x="620" y="314" width="280" height="63" rx="10" fill="#f4f4f5" stroke="#71717a" stroke-width="1.6"/>
+<text x="634" y="339" font-size="15" font-weight="bold" text-anchor="start" fill="#71717a">data/so_tay.pdf</text>
+<text x="634" y="361" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">file PDF đã lập chỉ mục gần nhất</text>
+<rect x="980" y="305" width="230" height="63" rx="10" fill="#f4f4f5" stroke="#71717a" stroke-width="1.6"/>
+<text x="994" y="330" font-size="15" font-weight="bold" text-anchor="start" fill="#71717a">evaluate.py</text>
+<text x="994" y="352" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">đo Hit@K từ questions.csv</text>
+<rect x="30" y="120" width="1740" height="279" rx="14" fill="none" stroke="#57606a" stroke-width="1.2" stroke-dasharray="3 5"/>
+<rect x="46" y="106" width="236.32" height="28" rx="14" fill="#57606a"/>
+<text x="58" y="125" font-size="16" font-weight="bold" text-anchor="start" fill="#ffffff">A. KIẾN TRÚC HỆ THỐNG</text>
+<path d="M230,221.5 L290,221.5" fill="none" stroke="#57606a" stroke-width="1.8" marker-end="url(#a57606a)"/>
+<path d="M540,220.5 L620,220.5" fill="none" stroke="#2f6fd6" stroke-width="1.8" marker-end="url(#a2f6fd6)" marker-start="url(#s2f6fd6)"/>
+<text x="580.0" y="212.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#2f6fd6">HTTP / JSON</text>
+<path d="M900,220.5 L980,220.5" fill="none" stroke="#1a8f80" stroke-width="1.8" marker-end="url(#a1a8f80)"/>
+<text x="940.0" y="212.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#1a8f80">import</text>
+<path d="M760.0,280 L760.0,314" fill="none" stroke="#57606a" stroke-width="1.8" marker-end="url(#a57606a)"/>
+<text x="796.0" y="301.0" font-size="12" font-weight="bold" text-anchor="middle" fill="#57606a">lưu PDF</text>
+<path d="M1095.0,305 L1095.0,271" fill="none" stroke="#57606a" stroke-width="1.8" marker-end="url(#a57606a)"/>
+<text x="1149.0" y="292.0" font-size="12" font-weight="bold" text-anchor="middle" fill="#57606a">gọi trực tiếp</text>
+<path d="M1210,220.5 L1255,220.5 L1255,171.5 L1300,171.5" fill="none" stroke="#c4501b" stroke-width="1.8" marker-end="url(#ac4501b)"/>
+<path d="M1210,220.5 L1255,220.5 L1255,248.5 L1300,248.5" fill="none" stroke="#c4501b" stroke-width="1.8" marker-end="url(#ac4501b)"/>
+<path d="M1210,220.5 L1255,220.5 L1255,325.5 L1300,325.5" fill="none" stroke="#7044c9" stroke-width="1.8" marker-end="url(#a7044c9)"/>
+<rect x="60" y="491" width="480" height="120" rx="10" fill="#eaf2fe" stroke="#2f6fd6" stroke-width="1.6"/>
+<text x="74" y="516" font-size="15" font-weight="bold" text-anchor="start" fill="#2f6fd6">① Tải PDF lên</text>
+<text x="74" y="538" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">app.py: chọn file → bấm “Lập chỉ mục”</text>
+<text x="74" y="557" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">POST /index (file, chunk_words = 60, chunk_overlap = 15)</text>
+<text x="74" y="576" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">api.py: kiểm tra đuôi .pdf, chồng lấn &lt; số từ,</text>
+<text x="74" y="595" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">khoá _index_lock, lưu tạm data/so_tay.pdf.uploading</text>
+<rect x="60" y="645" width="480" height="82" rx="10" fill="#eaf2fe" stroke="#2f6fd6" stroke-width="1.6"/>
+<text x="74" y="670" font-size="15" font-weight="bold" text-anchor="start" fill="#2f6fd6">② Trích xuất văn bản – extract_pages()</text>
+<text x="74" y="692" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">PyMuPDF đọc từng trang, chuẩn hoá Unicode NFC</text>
+<text x="74" y="711" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">→ danh sách {page, text} · ví dụ: 220 trang</text>
+<rect x="60" y="761" width="480" height="82" rx="10" fill="#eaf2fe" stroke="#2f6fd6" stroke-width="1.6"/>
+<text x="74" y="786" font-size="15" font-weight="bold" text-anchor="start" fill="#2f6fd6">③ Làm sạch – remove_repeated_lines()</text>
+<text x="74" y="808" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">bỏ dòng lặp trên &gt; 40% số trang (header/footer</text>
+<text x="74" y="827" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">“SỔ TAY SINH VIÊN … KHÓA 50”) và dòng chỉ có số trang</text>
+<rect x="60" y="877" width="480" height="158" rx="10" fill="#eaf2fe" stroke="#2f6fd6" stroke-width="1.6"/>
+<text x="74" y="902" font-size="15" font-weight="bold" text-anchor="start" fill="#2f6fd6">④ Tách mục – build_sections()</text>
+<text x="74" y="924" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">Máy trạng thái đọc từng dòng, mở mục mới khi gặp:</text>
+<text x="74" y="943" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">• đầu văn bản: quốc hiệu + QUY CHẾ / QUY ĐỊNH / …</text>
+<text x="74" y="962" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">• “Điều N.”   • “Chương …” / “Phần …”</text>
+<text x="74" y="981" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">• tiêu đề IN HOA hoặc mục La Mã “I. …”</text>
+<text x="74" y="1000" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">Mỗi mục nhớ tên văn bản (doc), chương, số trang</text>
+<text x="74" y="1019" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">→ 286 mục (Điều, tiêu đề, đầu văn bản…)</text>
+<rect x="60" y="1069" width="480" height="139" rx="10" fill="#eaf2fe" stroke="#2f6fd6" stroke-width="1.6"/>
+<text x="74" y="1094" font-size="15" font-weight="bold" text-anchor="start" fill="#2f6fd6">⑤ Chia chunk – split_section()</text>
+<text x="74" y="1116" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">cắt mục theo “khoản” (1. / a) / - …), gói tham lam</text>
+<text x="74" y="1135" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">giới hạn ≤ 60 từ và ≤ 126 token (MiniLM nhận tối đa 128)</text>
+<text x="74" y="1154" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">chồng lấn: lặp lại khoản cuối của chunk trước</text>
+<text x="74" y="1173" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">chunk thứ 2 trở đi có tiền tố “&lt;tên Điều&gt; (tiếp): ”</text>
+<text x="74" y="1192" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">→ 2006 chunk, kèm page, section_id, doc, chunk_idx</text>
+<rect x="60" y="1242" width="480" height="82" rx="10" fill="#eaf2fe" stroke="#2f6fd6" stroke-width="1.6"/>
+<text x="74" y="1267" font-size="15" font-weight="bold" text-anchor="start" fill="#2f6fd6">⑥ Embedding – embed()</text>
+<text x="74" y="1289" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">paraphrase-multilingual-MiniLM-L12-v2, theo lô 128</text>
+<text x="74" y="1308" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">mỗi chunk → vector 384 chiều, chuẩn hoá độ dài = 1</text>
+<rect x="60" y="1358" width="480" height="120" rx="10" fill="#eaf2fe" stroke="#2f6fd6" stroke-width="1.6"/>
+<text x="74" y="1383" font-size="15" font-weight="bold" text-anchor="start" fill="#2f6fd6">⑦ Lưu ChromaDB – build_index()</text>
+<text x="74" y="1405" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">ghi vào collection tạm so_tay_sv__building</text>
+<text x="74" y="1424" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">(khoảng cách cosine, schema = 2)</text>
+<text x="74" y="1443" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">xong mới xoá collection cũ và đổi tên → so_tay_sv</text>
+<text x="74" y="1462" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">lỗi giữa chừng → chỉ mục đang dùng vẫn nguyên vẹn</text>
+<rect x="60" y="1512" width="480" height="82" rx="10" fill="#fff8d9" stroke="#a37a00" stroke-width="1.6"/>
+<text x="74" y="1537" font-size="15" font-weight="bold" text-anchor="start" fill="#a37a00">⑧ Hoàn tất</text>
+<text x="74" y="1559" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">đổi tên file tạm → data/so_tay.pdf, mở khoá</text>
+<text x="74" y="1578" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">trả thống kê: 220 trang · 286 mục · 2006 đoạn</text>
+<path d="M300.0,611 L300.0,645" fill="none" stroke="#2f6fd6" stroke-width="1.8" marker-end="url(#a2f6fd6)"/>
+<path d="M300.0,727 L300.0,761" fill="none" stroke="#2f6fd6" stroke-width="1.8" marker-end="url(#a2f6fd6)"/>
+<path d="M300.0,843 L300.0,877" fill="none" stroke="#2f6fd6" stroke-width="1.8" marker-end="url(#a2f6fd6)"/>
+<path d="M300.0,1035 L300.0,1069" fill="none" stroke="#2f6fd6" stroke-width="1.8" marker-end="url(#a2f6fd6)"/>
+<path d="M300.0,1208 L300.0,1242" fill="none" stroke="#2f6fd6" stroke-width="1.8" marker-end="url(#a2f6fd6)"/>
+<path d="M300.0,1324 L300.0,1358" fill="none" stroke="#2f6fd6" stroke-width="1.8" marker-end="url(#a2f6fd6)"/>
+<path d="M300.0,1478 L300.0,1512" fill="none" stroke="#2f6fd6" stroke-width="1.8" marker-end="url(#a2f6fd6)"/>
+<rect x="570" y="501" width="200" height="101" rx="10" fill="#fdecec" stroke="#c83434" stroke-width="1.6"/>
+<text x="584" y="526" font-size="15" font-weight="bold" text-anchor="start" fill="#c83434">Lỗi</text>
+<text x="584" y="548" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">400: không phải PDF,</text>
+<text x="584" y="567" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">tham số sai</text>
+<text x="584" y="586" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">409: đang lập chỉ mục</text>
+<path d="M540,551.5 L570,551.5" fill="none" stroke="#c83434" stroke-width="1.8" marker-end="url(#ac83434)"/>
+<rect x="570" y="645" width="200" height="82" rx="10" fill="#fdecec" stroke="#c83434" stroke-width="1.6"/>
+<text x="584" y="670" font-size="15" font-weight="bold" text-anchor="start" fill="#c83434">PDF scan (ảnh)?</text>
+<text x="584" y="692" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">&lt; 30 ký tự/trang</text>
+<text x="584" y="711" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">→ lỗi 400: cần OCR</text>
+<path d="M540,686.0 L570,686.0" fill="none" stroke="#c83434" stroke-width="1.8" marker-end="url(#ac83434)"/>
+<rect x="60" y="1654" width="710" height="101" rx="10" fill="#f4f4f5" stroke="#71717a" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="74" y="1679" font-size="15" font-weight="bold" text-anchor="start" fill="#71717a">Đánh giá – evaluate.py (chạy riêng, không qua API)</text>
+<text x="74" y="1701" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">đọc questions.csv → retrieve() lấy top-K → Hit@K: có đoạn nào đúng expected_page?</text>
+<text x="74" y="1720" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">tuỳ chọn gọi answer_with_rag() để lấy câu trả lời → ghi results.csv</text>
+<text x="74" y="1739" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">--no-llm: chỉ đo bộ truy xuất, không gọi Qwen</text>
+<rect x="860" y="491" width="560" height="101" rx="10" fill="#e9f7ee" stroke="#23884a" stroke-width="1.6"/>
+<text x="874" y="516" font-size="15" font-weight="bold" text-anchor="start" fill="#23884a">① Người dùng đặt câu hỏi</text>
+<text x="874" y="538" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">app.py: nhập câu hỏi, chọn K (mặc định 5), ngưỡng (0,30)</text>
+<text x="874" y="557" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">và chế độ: Có RAG / Không RAG / So sánh cả hai</text>
+<text x="874" y="576" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">POST /ask {question, mode, top_k, min_score}</text>
+<rect x="860" y="626" width="560" height="63" rx="10" fill="#e9f7ee" stroke="#23884a" stroke-width="1.6"/>
+<text x="874" y="651" font-size="15" font-weight="bold" text-anchor="start" fill="#23884a">② Kiểm tra – api.py /ask</text>
+<text x="874" y="673" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">đã có chỉ mục chưa? có đang lập chỉ mục không?</text>
+<polygon points="1140.0,723.0 1250.0,763 1140.0,803.0 1030.0,763" fill="#e9f7ee" stroke="#23884a" stroke-width="1.6"/>
+<text x="1140.0" y="768" font-size="14" font-weight="bold" text-anchor="middle" fill="#23884a">Chế độ?</text>
+<rect x="860" y="837.0" width="560" height="63" rx="10" fill="#e9f7ee" stroke="#23884a" stroke-width="1.6"/>
+<text x="874" y="862.0" font-size="15" font-weight="bold" text-anchor="start" fill="#23884a">③ Embedding câu hỏi – embed()</text>
+<text x="874" y="884.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">cùng mô hình MiniLM → vector 384 chiều</text>
+<rect x="860" y="934.0" width="560" height="82" rx="10" fill="#e9f7ee" stroke="#23884a" stroke-width="1.6"/>
+<text x="874" y="959.0" font-size="15" font-weight="bold" text-anchor="start" fill="#23884a">④ Truy xuất top-K – retrieve()</text>
+<text x="874" y="981.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">ChromaDB tìm K chunk gần nhất (cosine, chỉ mục HNSW)</text>
+<text x="874" y="1000.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">score = 1 − khoảng cách cosine (càng gần 1 càng giống)</text>
+<rect x="860" y="1050.0" width="560" height="82" rx="10" fill="#e9f7ee" stroke="#23884a" stroke-width="1.6"/>
+<text x="874" y="1075.0" font-size="15" font-weight="bold" text-anchor="start" fill="#23884a">⑤ Lọc theo ngưỡng</text>
+<text x="874" y="1097.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">ngưỡng = max(MIN_SCORE 0,30 ; score cao nhất − 0,10)</text>
+<text x="874" y="1116.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">đoạn dưới ngưỡng vẫn trả về để hiển thị nhưng used = false</text>
+<polygon points="1140.0,1166.0 1290.0,1210.0 1140.0,1254.0 990.0,1210.0" fill="#e9f7ee" stroke="#23884a" stroke-width="1.6"/>
+<text x="1140.0" y="1215.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#23884a">Còn đoạn đạt ngưỡng?</text>
+<rect x="860" y="1288.0" width="560" height="101" rx="10" fill="#e9f7ee" stroke="#23884a" stroke-width="1.6"/>
+<text x="874" y="1313.0" font-size="15" font-weight="bold" text-anchor="start" fill="#23884a">⑥ Mở rộng cùng Điều – expand_hits()</text>
+<text x="874" y="1335.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">từ ≤ 3 đoạn đạt ngưỡng đầu tiên, lấy thêm ≤ 8 chunk</text>
+<text x="874" y="1354.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">cùng section_id (cùng Điều/mục), ưu tiên chunk liền kề</text>
+<text x="874" y="1373.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">→ đủ các khoản a, b, c… dù chỉ một khoản khớp câu hỏi</text>
+<rect x="860" y="1423.0" width="560" height="101" rx="10" fill="#e9f7ee" stroke="#23884a" stroke-width="1.6"/>
+<text x="874" y="1448.0" font-size="15" font-weight="bold" text-anchor="start" fill="#23884a">⑦ Ghép ngữ cảnh – build_context()</text>
+<text x="874" y="1470.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">lấy đoạn đạt ngưỡng rồi đoạn mở rộng tới khi đủ 1500 từ</text>
+<text x="874" y="1489.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">(đánh dấu used = true), xếp lại theo thứ tự trong tài liệu</text>
+<text x="874" y="1508.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">mỗi đoạn có nhãn [Nguồn: &lt;văn bản&gt; – &lt;Điều&gt;, trang N]</text>
+<rect x="860" y="1558.0" width="560" height="101" rx="10" fill="#e9f7ee" stroke="#23884a" stroke-width="1.6"/>
+<text x="874" y="1583.0" font-size="15" font-weight="bold" text-anchor="start" fill="#23884a">⑧ Tạo prompt – SYSTEM_PROMPT + RAG_PROMPT</text>
+<text x="874" y="1605.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">5 quy tắc: chỉ dùng đoạn trích · không có thì nói</text>
+<text x="874" y="1624.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">“không đề cập” · giữ nguyên số liệu · liệt kê đủ khoản</text>
+<text x="874" y="1643.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">· cuối mỗi ý ghi nguồn (Điều X, trang Y)</text>
+<rect x="860" y="1693.0" width="560" height="101" rx="10" fill="#f1eafd" stroke="#7044c9" stroke-width="1.6"/>
+<text x="874" y="1718.0" font-size="15" font-weight="bold" text-anchor="start" fill="#7044c9">⑨ Sinh câu trả lời – call_llm()</text>
+<text x="874" y="1740.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">POST Ollama /api/chat · model qwen2.5:3b</text>
+<text x="874" y="1759.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">temperature 0,1 · num_ctx 8192 · keep_alive 30 phút</text>
+<text x="874" y="1778.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">lần đầu ≈ 1 phút (nạp model), các lần sau ≈ 3–6 giây</text>
+<rect x="860" y="1828.0" width="560" height="101" rx="10" fill="#fff8d9" stroke="#a37a00" stroke-width="1.6"/>
+<text x="874" y="1853.0" font-size="15" font-weight="bold" text-anchor="start" fill="#a37a00">⑩ Trả kết quả</text>
+<text x="874" y="1875.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">JSON: rag_answer, hits [text, score, page_label, expanded,</text>
+<text x="874" y="1894.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">used], llm_called, elapsed → app.py hiện câu trả lời</text>
+<text x="874" y="1913.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">và danh sách nguồn (đoạn mở rộng / dưới ngưỡng có ghi chú)</text>
+<path d="M1140.0,592 L1140.0,626" fill="none" stroke="#23884a" stroke-width="1.8" marker-end="url(#a23884a)"/>
+<path d="M1140.0,689 L1140.0,723.0" fill="none" stroke="#23884a" stroke-width="1.8" marker-end="url(#a23884a)"/>
+<path d="M1140.0,803.0 L1140.0,837.0" fill="none" stroke="#23884a" stroke-width="1.8" marker-end="url(#a23884a)"/>
+<text x="1150.0" y="824.0" font-size="12" font-weight="bold" text-anchor="start" fill="#23884a">rag / compare</text>
+<path d="M1140.0,900.0 L1140.0,934.0" fill="none" stroke="#23884a" stroke-width="1.8" marker-end="url(#a23884a)"/>
+<path d="M1140.0,1016.0 L1140.0,1050.0" fill="none" stroke="#23884a" stroke-width="1.8" marker-end="url(#a23884a)"/>
+<path d="M1140.0,1132.0 L1140.0,1166.0" fill="none" stroke="#23884a" stroke-width="1.8" marker-end="url(#a23884a)"/>
+<path d="M1140.0,1254.0 L1140.0,1288.0" fill="none" stroke="#23884a" stroke-width="1.8" marker-end="url(#a23884a)"/>
+<text x="1150.0" y="1275.0" font-size="12" font-weight="bold" text-anchor="start" fill="#23884a">Có</text>
+<path d="M1140.0,1389.0 L1140.0,1423.0" fill="none" stroke="#23884a" stroke-width="1.8" marker-end="url(#a23884a)"/>
+<path d="M1140.0,1524.0 L1140.0,1558.0" fill="none" stroke="#23884a" stroke-width="1.8" marker-end="url(#a23884a)"/>
+<path d="M1140.0,1659.0 L1140.0,1693.0" fill="none" stroke="#23884a" stroke-width="1.8" marker-end="url(#a23884a)"/>
+<path d="M1140.0,1794.0 L1140.0,1828.0" fill="none" stroke="#23884a" stroke-width="1.8" marker-end="url(#a23884a)"/>
+<rect x="1450" y="626" width="280" height="63" rx="10" fill="#fdecec" stroke="#c83434" stroke-width="1.6"/>
+<text x="1464" y="651" font-size="15" font-weight="bold" text-anchor="start" fill="#c83434">HTTP 409</text>
+<text x="1464" y="673" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">chưa có chỉ mục / đang lập chỉ mục</text>
+<path d="M1420,657.5 L1450,657.5" fill="none" stroke="#c83434" stroke-width="1.8" marker-end="url(#ac83434)"/>
+<rect x="1450" y="711" width="280" height="101" rx="10" fill="#f1eafd" stroke="#7044c9" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="1464" y="736" font-size="15" font-weight="bold" text-anchor="start" fill="#7044c9">Chế độ “Không RAG”</text>
+<text x="1464" y="758" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">gửi thẳng câu hỏi cho Qwen,</text>
+<text x="1464" y="777" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">không có đoạn trích → dễ bịa</text>
+<text x="1464" y="796" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">“So sánh”: chạy cả hai nhánh</text>
+<path d="M1250.0,763 L1450,763" fill="none" stroke="#7044c9" stroke-width="1.8" marker-end="url(#a7044c9)"/>
+<text x="1350.0" y="755" font-size="12" font-weight="bold" text-anchor="middle" fill="#7044c9">no_rag / compare</text>
+<rect x="1450" y="1158.0" width="280" height="101" rx="10" fill="#fff8d9" stroke="#a37a00" stroke-width="1.6"/>
+<text x="1464" y="1183.0" font-size="15" font-weight="bold" text-anchor="start" fill="#a37a00">Không gọi LLM</text>
+<text x="1464" y="1205.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">trả lời ngay: “Sổ tay không đề</text>
+<text x="1464" y="1224.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">cập nội dung này.”</text>
+<text x="1464" y="1243.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">ví dụ: “Cách nấu phở bò?” (0,23)</text>
+<path d="M1290.0,1210.0 L1450,1210.0" fill="none" stroke="#a37a00" stroke-width="1.8" marker-end="url(#aa37a00)"/>
+<text x="1370.0" y="1202.0" font-size="12" font-weight="bold" text-anchor="middle" fill="#a37a00">Không</text>
+<rect x="1450" y="1699.0" width="280" height="82" rx="10" fill="#fdecec" stroke="#c83434" stroke-width="1.6"/>
+<text x="1464" y="1724.0" font-size="15" font-weight="bold" text-anchor="start" fill="#c83434">LLMError → HTTP 502</text>
+<text x="1464" y="1746.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">Ollama chưa chạy / chưa pull</text>
+<text x="1464" y="1765.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">model / quá 300 giây</text>
+<path d="M1420,1740.0 L1450,1740.0" fill="none" stroke="#c83434" stroke-width="1.8" marker-end="url(#ac83434)"/>
+<path d="M1730,761.5 L1752,761.5 L1752,1679.0 L1380,1679.0 L1380,1693.0" fill="none" stroke="#7044c9" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#a7044c9)"/>
+<path d="M540,1418.0 L815,1418.0 L815,975.0 L860,975.0" fill="none" stroke="#c4501b" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#ac4501b)"/>
+<text x="665.0" y="1408.0" font-size="12" font-weight="bold" text-anchor="middle" fill="#c4501b">chroma_db/</text>
+<text x="665.0" y="1436.0" font-size="12" font-weight="normal" text-anchor="middle" fill="#c4501b">Pha 2 đọc ở ④</text>
+<rect x="30" y="457" width="760" height="1498.0" rx="14" fill="none" stroke="#2f6fd6" stroke-width="1.2" stroke-dasharray="3 5"/>
+<rect x="46" y="443" width="424.8" height="28" rx="14" fill="#2f6fd6"/>
+<text x="58" y="462" font-size="16" font-weight="bold" text-anchor="start" fill="#ffffff">B. PHA 1 – LẬP CHỈ MỤC (1 lần / mỗi PDF)</text>
+<rect x="840" y="457" width="930" height="1498.0" rx="14" fill="none" stroke="#23884a" stroke-width="1.2" stroke-dasharray="3 5"/>
+<rect x="856" y="443" width="345.44" height="28" rx="14" fill="#23884a"/>
+<text x="868" y="462" font-size="16" font-weight="bold" text-anchor="start" fill="#ffffff">C. PHA 2 – HỎI ĐÁP (mỗi câu hỏi)</text>
+<text x="60" y="1999.0" font-size="14" font-weight="bold" text-anchor="start" fill="#1f2328">Chú thích:</text>
+<rect x="160" y="1985.0" width="22" height="18" rx="4" fill="#eaf2fe" stroke="#2f6fd6" stroke-width="1.6"/>
+<text x="190" y="1999.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">bước lập chỉ mục</text>
+<rect x="340.24" y="1985.0" width="22" height="18" rx="4" fill="#e9f7ee" stroke="#23884a" stroke-width="1.6"/>
+<text x="370.24" y="1999.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">bước hỏi đáp</text>
+<rect x="492.92" y="1985.0" width="22" height="18" rx="4" fill="#f1eafd" stroke="#7044c9" stroke-width="1.6"/>
+<text x="522.9200000000001" y="1999.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">mô hình ngôn ngữ (Ollama)</text>
+<rect x="735.1700000000001" y="1985.0" width="22" height="18" rx="4" fill="#fdeee6" stroke="#c4501b" stroke-width="1.6"/>
+<text x="765.1700000000001" y="1999.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">lưu trữ / embedding</text>
+<rect x="936.08" y="1985.0" width="22" height="18" rx="4" fill="#fdecec" stroke="#c83434" stroke-width="1.6"/>
+<text x="966.08" y="1999.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">lỗi trả về giao diện</text>
+<rect x="1143.88" y="1985.0" width="22" height="18" rx="4" fill="#fff8d9" stroke="#a37a00" stroke-width="1.6"/>
+<text x="1173.88" y="1999.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">kết quả trả về</text>
+<rect x="1310.3400000000001" y="1985.0" width="22" height="18" rx="4" fill="#f4f4f5" stroke="#71717a" stroke-width="1.6"/>
+<text x="1340.3400000000001" y="1999.0" font-size="13" font-weight="normal" text-anchor="start" fill="#1f2328">thành phần phụ</text>
+</svg>
