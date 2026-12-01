@@ -3,7 +3,10 @@ evaluate.py - Chạy bộ câu hỏi thử nghiệm để lấy số liệu cho 
 
 Cách dùng:
     python evaluate.py --pdf data/so_tay.pdf --questions questions.csv
-    python evaluate.py --questions questions.csv --no-llm    # chỉ đo Hit@K, không tốn API
+    python evaluate.py --questions questions.csv --no-llm    # chỉ đo Hit@K, không gọi LLM
+
+LLM cố định là Qwen 2.5 3B qua Ollama (cần chạy Ollama trước, trừ khi dùng --no-llm).
+Hit@K chỉ tính trên top-K của tìm kiếm vector, không tính các đoạn mở rộng cùng mục.
 
 File questions.csv (UTF-8) gồm các cột:
     question        câu hỏi
@@ -39,17 +42,17 @@ def main():
     ap.add_argument("--out", default="results.csv")
     ap.add_argument("--k", type=int, default=rc.TOP_K)
     ap.add_argument("--min-score", type=float, default=rc.MIN_SCORE)
-    ap.add_argument("--provider", default="gemini", choices=["gemini", "openai", "ollama"])
-    ap.add_argument("--model", default=None)
     ap.add_argument("--no-llm", action="store_true", help="Chỉ đánh giá bộ truy xuất")
     ap.add_argument("--sleep", type=float, default=0.0,
-                    help="Nghỉ giữa các câu (giây) để tránh giới hạn lượt gọi API")
+                    help="Nghỉ giữa các câu (giây) cho máy đỡ nóng khi chạy LLM cục bộ")
     args = ap.parse_args()
 
     if args.pdf:
         print("Đang lập chỉ mục:", rc.build_index(args.pdf))
     if rc.index_size() == 0:
         raise SystemExit("Chưa có chỉ mục. Chạy lại với --pdf data/so_tay.pdf")
+    if not rc.index_is_current():
+        raise SystemExit("Chỉ mục được tạo bằng phiên bản cũ. Chạy lại với --pdf data/so_tay.pdf")
 
     with open(args.questions, encoding="utf-8-sig") as f:
         rows = list(csv.DictReader(f))
@@ -73,17 +76,21 @@ def main():
         if args.no_llm:
             hits = rc.retrieve(q, args.k)
         else:
-            t0 = time.time()
-            out["rag_answer"], hits, _ = rc.answer_with_rag(
-                q, args.k, args.min_score, args.provider, args.model)
-            rag_times.append(time.time() - t0)
-            out["rag_time"] = f"{rag_times[-1]:.2f}"
+            try:
+                t0 = time.time()
+                out["rag_answer"], hits, _ = rc.answer_with_rag(q, args.k, args.min_score)
+                rag_times.append(time.time() - t0)
+                out["rag_time"] = f"{rag_times[-1]:.2f}"
 
-            t0 = time.time()
-            out["no_rag_answer"] = rc.answer_without_rag(q, args.provider, args.model)
-            norag_times.append(time.time() - t0)
-            out["no_rag_time"] = f"{norag_times[-1]:.2f}"
+                t0 = time.time()
+                out["no_rag_answer"] = rc.answer_without_rag(q)
+                norag_times.append(time.time() - t0)
+                out["no_rag_time"] = f"{norag_times[-1]:.2f}"
+            except rc.LLMError as e:
+                raise SystemExit(f"Lỗi LLM: {e}")
 
+        # Hit@K chỉ tính trên top-K thật, bỏ các đoạn mở rộng cùng mục
+        hits = [h for h in hits if not h.get("expanded")]
         out["retrieved_pages"] = "; ".join(rc.page_label(h) for h in hits)
         out["top1_score"] = f"{hits[0]['score']:.3f}" if hits else ""
 
