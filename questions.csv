@@ -1,10 +1,10 @@
 ﻿question,expected_answer,expected_page,type
-Sinh viên cần tích luỹ bao nhiêu tín chỉ để tốt nghiệp?,,,truc_tiep
-Điểm trung bình bao nhiêu thì bị cảnh báo học vụ?,,,truc_tiep
-Mỗi học kỳ được đăng ký tối đa bao nhiêu tín chỉ?,,,truc_tiep
-Điểm chữ B tương ứng bao nhiêu điểm hệ 4?,,,truc_tiep
-Khi nào thì bị đuổi học?,,,dien_dat_khac
-Muốn tạm nghỉ học một học kỳ thì làm thế nào?,,,dien_dat_khac
-Học giỏi thì có được tiền thưởng không?,,,dien_dat_khac
-Căn tin trường mở cửa lúc mấy giờ?,,,ngoai_pham_vi
-Học phí ngành Công nghệ thông tin năm nay là bao nhiêu?,,,ngoai_pham_vi
+Sinh viên cần tích luỹ bao nhiêu tín chỉ để tốt nghiệp?,"Sổ tay không nêu con số tín chỉ cụ thể. Theo Điều 15 Quy chế đào tạo đại học, sinh viên được công nhận tốt nghiệp khi: a) tích lũy đủ học phần, số tín chỉ và các nội dung bắt buộc theo yêu cầu của CTĐT, đạt chuẩn đầu ra; b) điểm trung bình tích lũy toàn khóa từ trung bình trở lên; c) không bị truy cứu trách nhiệm hình sự hoặc đang bị kỷ luật mức đình chỉ học tập.",23,truc_tiep
+Điểm trung bình bao nhiêu thì bị cảnh báo học vụ?,"Theo Điều 12 (đào tạo chính quy), cuối mỗi học kỳ chính bị cảnh báo học tập nếu: điểm trung bình học kỳ dưới 0,8 (học kỳ đầu) hoặc dưới 1,0 (các học kỳ sau); hoặc điểm trung bình tích lũy dưới 1,2 (năm 1), 1,4 (năm 2), 1,6 (năm 3), 1,8 (các năm sau); hoặc số tín chỉ không đạt trong học kỳ vượt 50% khối lượng đăng ký, hoặc tổng tín chỉ nợ đọng vượt 24.",21,truc_tiep
+Mỗi học kỳ được đăng ký tối đa bao nhiêu tín chỉ?,"Sổ tay không nêu số tín chỉ cố định. Theo Điều 9 khoản 1 điểm e, khối lượng tối đa mỗi học kỳ chính không vượt quá 3/2 khối lượng trung bình một học kỳ theo kế hoạch học tập chuẩn của CTĐT (tối thiểu không ít hơn 2/3).",16,truc_tiep
+Điểm chữ B tương ứng bao nhiêu điểm hệ 4?,"Điểm B tương ứng 3,0 theo thang điểm 4 (Điều 11 khoản 3); trên thang điểm 10 là 7,0 – 7,7 (Điều 10).",20,truc_tiep
+Khi nào thì bị đuổi học?,"Sổ tay dùng thuật ngữ 'buộc thôi học'. Theo Điều 12 khoản 2 (chính quy), sinh viên bị buộc thôi học khi: a) bị cảnh báo học tập 03 lần liên tiếp; b) bị cảnh báo học tập đến lần thứ tư tính từ đầu khóa; c) thời gian học vượt quá thời gian tối đa quy định tại Điều 3 (8 năm với đại học chính quy cấp bằng thứ nhất).",22,dien_dat_khac
+Muốn tạm nghỉ học một học kỳ thì làm thế nào?,"Theo Điều 16: làm đơn trình bày rõ lý do, có xác nhận của Trưởng khoa, kèm bảng điểm hợp lệ và giấy tờ liên quan, nộp về Phòng CTCT&HSSV. Nghỉ vì lý do cá nhân phải đã học tối thiểu 01 học kỳ, không thuộc diện bị xem xét buộc thôi học/kỷ luật, và nộp đơn ít nhất 2 tuần trước khi học kỳ mới bắt đầu. Hai tuần trước khi hết thời gian tạm dừng phải làm đơn xin trở lại học.",26,dien_dat_khac
+Học giỏi thì có được tiền thưởng không?,"Có. Theo Quy chế công tác sinh viên: (1) Điều 32 – cuối năm học xét danh hiệu sinh viên Khá/Giỏi/Xuất sắc (Giỏi: học tập từ giỏi và rèn luyện từ tốt trở lên), mức khen thưởng theo Quy chế chi tiêu nội bộ; (2) Điều 27 – học bổng khuyến khích học tập mỗi học kỳ cho sinh viên học tập, rèn luyện từ khá trở lên, tích lũy từ 15 tín chỉ, mức = số tín chỉ x định mức học phí 1 tín chỉ x 1,0 (Khá) / 1,25 (Giỏi) / 1,5 (Xuất sắc).",79,dien_dat_khac
+Căn tin trường mở cửa lúc mấy giờ?,"Sổ tay không đề cập nội dung này. (Sổ tay chỉ nói Phòng Quản trị quản lý dịch vụ căn tin ở 280 An Dương Vương và 222 Lê Văn Sỹ, trang 176, không có giờ mở cửa.)",,ngoai_pham_vi
+Học phí ngành Công nghệ thông tin năm nay là bao nhiêu?,"Sổ tay không đề cập nội dung này. (Sổ tay có các mục miễn giảm học phí, hỗ trợ học phí sinh viên sư phạm nhưng không có mức học phí của ngành nào.)",,ngoai_pham_vi
