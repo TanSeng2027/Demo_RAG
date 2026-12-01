@@ -79,9 +79,12 @@ with st.sidebar:
         st.error(err)
     elif status["ready"]:
         st.caption(f"Chỉ mục hiện có **{status['chunks']}** đoạn.")
+        if status.get("outdated"):
+            st.warning("Chỉ mục được tạo bằng phiên bản cũ của bộ chia đoạn. "
+                       "Hãy tải PDF và bấm **Lập chỉ mục** lại.")
         s = status["last_stats"]
         if s:
-            st.caption(f"{s['pages']} trang · {s['sections']} mục (Điều) · {s['chunks']} đoạn")
+            st.caption(f"{s['pages']} trang · {s['sections']} mục · {s['chunks']} đoạn")
             if s["too_long"]:
                 st.warning(f"{s['too_long']} đoạn vượt {s['token_limit']} token "
                            "của mô hình embedding, phần cuối bị cắt khi mã hoá. "
@@ -92,8 +95,7 @@ with st.sidebar:
         st.info("Chưa có chỉ mục. Hãy tải PDF và bấm **Lập chỉ mục**.")
 
     st.header("2. Mô hình ngôn ngữ")
-    provider = st.selectbox("Nhà cung cấp", ["gemini", "openai", "ollama"])
-    model = st.text_input("Tên model", cfg["default_models"][provider])
+    st.caption(f"**{cfg['llm_model']}** chạy cục bộ qua Ollama")
 
     st.header("3. Truy xuất")
     top_k = st.slider("Số đoạn truy xuất (K)", 1, 15, cfg["top_k"])
@@ -119,12 +121,17 @@ if "messages" not in st.session_state:
     st.session_state.messages = []
 
 
-def show_sources(hits, min_score):
+def show_sources(hits):
     with st.expander(f"Xem {len(hits)} đoạn trích nguồn"):
         for i, h in enumerate(hits, start=1):
-            used = "" if h["score"] >= min_score else " · *dưới ngưỡng, không dùng*"
-            st.markdown(f"**{i}. {h['section']}** · {h['page_label']} · "
-                        f"tương đồng `{h['score']:.2f}`{used}")
+            if h.get("expanded"):
+                how = "*bổ sung cùng mục*"
+            else:
+                how = f"tương đồng `{h['score']:.2f}`"
+                if not h.get("used"):
+                    how += " · *dưới ngưỡng, không dùng*"
+            where = f"{h['doc']} › " if h.get("doc") and h["doc"] != h["section"] else ""
+            st.markdown(f"**{i}. {where}{h['section']}** · {h['page_label']} · {how}")
             st.caption(h["text"])
 
 
@@ -138,10 +145,10 @@ def render_answer(msg):
         with c2:
             st.markdown("##### Có RAG")
             st.markdown(r["rag_answer"])
-            show_sources(r["hits"], msg["min_score"])
+            show_sources(r["hits"])
     elif r["mode"] == "rag":
         st.markdown(r["rag_answer"])
-        show_sources(r["hits"], msg["min_score"])
+        show_sources(r["hits"])
     else:
         st.markdown(r["no_rag_answer"])
     st.caption(f"{r['provider']} · {r['model']} · {r['elapsed']:.1f}s")
@@ -160,15 +167,15 @@ if question:
         st.markdown(question)
     with st.chat_message("assistant"):
         with st.spinner("Đang tìm trong sổ tay và soạn câu trả lời..."):
-            resp, err = api("POST", "/ask", timeout=300, json={
+            # compare = 2 lần gọi LLM, mỗi lần tối đa LLM_TIMEOUT (300s) ở backend
+            resp, err = api("POST", "/ask", timeout=660, json={
                 "question": question, "mode": MODES[mode_label],
                 "top_k": top_k, "min_score": min_score,
-                "provider": provider, "model": model,
             })
         if err:
             st.error(err)
             st.stop()
-        msg = {"role": "assistant", "resp": resp, "min_score": min_score}
+        msg = {"role": "assistant", "resp": resp}
         render_answer(msg)
     st.session_state.messages.append({"role": "user", "content": question})
     st.session_state.messages.append(msg)
